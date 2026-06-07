@@ -1,0 +1,7 @@
+<resources>
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_dark">#AA8F39</color>
+    <color name="night_bg">#121212</color>
+    <color name="white_text">#FFFFFF</color>
+    <color name="gray_sub">#888888</color>
+</resources>
